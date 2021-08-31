@@ -5,4 +5,6 @@ After the conditions have been processed and adjusted via our regex algorithm, t
 3. Split on keywords
 
 ### Simple Parsing (, ), &&, ||
-``
+
+Original: `COMP1511 || DPST1091 || COMP1911 || COMP1917`
+Tokenised: `COMP1511 || DPST1091 || COMP1911 || COMP1917`
