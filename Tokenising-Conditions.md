@@ -4,7 +4,39 @@ After the conditions have been processed and adjusted via our regex algorithm, t
 2. Split on (, ), &&, ||
 3. Split on keywords
 
-### Simple Parsing (, ), &&, ||
+### Simple ||
 
-Original: `COMP1511 || DPST1091 || COMP1911 || COMP1917`
-Tokenised: `COMP1511 || DPST1091 || COMP1911 || COMP1917`
+**Original:** `COMP1511 || DPST1091 || COMP1911 || COMP1917`
+
+**Tokenised:** `[(, COMP1511, ||, DPST1091, ||, COMP1911, ||, COMP1917, )]`
+
+**Notes:**  Split on ||
+
+### Simple &&
+**Original:** `COMP1511 && DPST1091 && COMP1911 && COMP1917`
+
+**Tokenised:** `[(, COMP1511, &&, DPST1091, &&, COMP1911, &&, COMP1917, )]`
+
+**Notes:** Split on &&
+
+### Complex &&, ||, (, )
+**Original:** `(MMAN2400 || ENGG2400) && (MMAN2100 || DESN2000)`
+
+**Tokenised:** `[(, MMAN2400, ||, ENGG2400, ), &&, (, MMAN2100, ||, DESN2000, )]`
+
+**Notes:** Split on all the key tokens
+
+### Simple "in"
+**Original:** `24UOC in COMP`
+
+**Tokenised:** `[(, 24UOC, in, COMP, )]`
+
+**Notes:** Treat "in" as a keyword
+
+
+### Complex "in"
+**Original:** `96UOC in (COMP || SENG || MATH) && COMP1511 && COMP1521`
+
+**Tokenised:** `[(, 96UOC, in, (, COMP, ||, SENG, ||, MATH, ), &&, COMP1511, &&, COMP1521]`
+
+**Notes::** Treat "in" as a keyword
