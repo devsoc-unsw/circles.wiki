@@ -8,14 +8,14 @@ Many of the prerequisites in the UNSW Handbook are hand-written by the relevant 
 
 ## What to Feed the Algorithm
 The algorithm eats a simple diet with components clearly distinguished. It uses:
-- && for **and**
+- && for **and** and **including**
 - || for **or**
-- 'in' for uhh things that are in other things, and
+- 'in' for uhh **in** and **from**, and
 - ( ) round brackets for grouping components.
 
 These all help us demonstrate the relationships between components.
 
-It can't digest complex handwritten text and only wants to eat simple course, program and/or specialisation codes. Any important requirement that can't be reduced to codes should go into a new 'warning' text pop-up. 
+It can't digest complex handwritten text and only wants to eat simple course, program and/or specialisation codes. Any important requirement that can't be reduced to codes should go into a new 'warning' text pop-up (see Example 2 below). 
 
 ## How to Cook
 
@@ -30,7 +30,9 @@ The conditions are sitting in _conditionsProcessed.json_. You'll see the initial
 }
 ```
 
-The **processed** value is ultimately what we want to feed the algorithm. Here, the algorithm will be happy just with the program code. This means we should access the **processed** key and change its value to only include the specialisation code:
+The **original** value is the pre-requisite text straight from the handbook. The **processed** value is ultimately what we want to feed the algorithm. It already looks different to the original text because we have run some regex magic on the file. 
+
+Here, the algorithm will be happy just with the program code. This means we should access the **processed** key and change its value to only include the specialisation code:
 
 ```
 "ACCT3202": {
@@ -41,7 +43,7 @@ The **processed** value is ultimately what we want to feed the algorithm. Here, 
 }
 ```
 
-Many of the pre-requisites are fine as is! For example, ACCT3610's processed value, depicted below, is already clear and has no issues with grouping or arbitrary plaintext. You don't need to do anything with it:
+Many of the pre-requisites are fine as is! For example, ACCT3610's processed value, depicted below, is already clear and has no issues with grouping or arbitrary plaintext. The regex magic worked and you don't need to do anything with it:
 
 ```
 "ACCT3610": {
@@ -57,15 +59,15 @@ Take a look at the skeleton code in _**insertFile**_. I have been using function
 ## Common Ingredients and Allergies
 
 Below are some common conventions for the transformations:
-- minimum WAM requirements, such as `you need to have a WAM over 85 (rip)`, become `85WAM`.
-- minimum course grade requirements similarly become `XXGRADE`.
-- general references to a faculty's majors, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations.
-- general references to a faculty's programs, like `you gotta be in Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5).
+- **minimum WAM** requirements, such as `you need to have a WAM over 85 (rip)`, become `85WAM`.
+- **minimum course grade** requirements similarly become `XXGRADE`.
+- **general references to a faculty's majors/minors**, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations.
+- **general references to a faculty's programs**, like `you gotta be in one of da Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5). 
 - any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside.
 
 ### Allergy 1: Exclusions
 
-'Exclusions' are a little spicy. If you see what looks like an exclusion, we need to put it in a different file called _coursesProcessed.json_. For our purposes, in the skeleton file we have pulled all course data into the global variable COURSES. All you need to do is add the excluded course / program / major to the **exclusions** key in the COURSES dictionary. For example: `COURSES[courseCode]["exclusions"]["MATH1241"] = 1`. The exclusion does not need to go into the **processed** value (see also Example 4 below).
+'Exclusions' are a little spicy. If you see what looks like an exclusion, we need to put it in a different file called _coursesProcessed.json_. For our purposes, in the skeleton file we have pulled all course data into the global variable `COURSES`. All you need to do is add the excluded course / program / major to the **exclusions** key in the `COURSES` dictionary. For example: `COURSES[courseCode]["exclusions"]["MATH1241"] = Higher Level Mathematics 1B`. The exclusion does not need to go into the **processed** value (see also Example 4 below).
 
 ### Allergy 2: Complex text
 
@@ -75,7 +77,7 @@ If we have some text that can't be reduced to a simple operation, then you might
 
 Below are examples of some transformations.
 
-## Example 0: COMP9461
+### Example 0: COMP9461
 
 This example shows a simple case of reducing to program codes:
 
@@ -85,7 +87,7 @@ This example shows a simple case of reducing to program codes:
 "processed": "4515 || 3648"
 ```
 
-## Example 1: COMP4920
+### Example 1: COMP4920
 
 This example shows the use of UOC and some simple grouping:
 
@@ -119,7 +121,7 @@ This example shows how we can reduce complex requirements to simple operations:
 
 ### Example 4: COMP6721
 
-This example has an exclusion (SENGAH) that has been put into the COURSES dictionary:
+This example has an exclusion `SENGAH` that has been put into the COURSES dictionary. It does not need to go into the processed pre-requisite:
 
 ```
 "original": "Pre-requisite: MATH1081 AND COMP2521 AND (not enrolled in SENGAH)<br/><br/>"
