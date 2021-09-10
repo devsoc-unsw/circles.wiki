@@ -1,7 +1,9 @@
 # Hardcoding Manual Fixes for Course Prerequisites
 
-TODO:
-- skeleton file
+Status:
+- COMP: done
+- Next priority (ENGG + COMP minors): ENGG, ACCT, FINS, INFSA, MARK, MATH, PSYC
+- Then (Commerce majors): COMM, ECON, IBUS, MGMT, TABL
 
 ## Ew hardcoding ... why?
 Many of the prerequisites in the UNSW Handbook are hand-written by the relevant departments. We need to put them into a format that can be processed by our algorithm. The algorithm checks whether a student satisfies pre-requisites in order to enrol in a course. 
@@ -54,15 +56,18 @@ Many of the pre-requisites are fine as is! For example, ACCT3610's processed val
 
 ## Where to Cook
 
-Take a look at the skeleton code in _**insertFile**_. I have been using functions for each change, but feel free to do it however you think is most efficient.
+Take a look at the skeleton code in _**backend/data/processors/manualFixes/template.py**_ and copy it into a new file. 
+
+I have been using functions for each change (or the same function if multiple courses have identical pre-requisites), but feel free to do it however you think is most efficient. I tend to name functions by the course code affected: e.g. `COMP_1511()` for COMP1511 or `COMP_9301_3()` for course codes COMP9301, COMP9302 and COMP9303 if they had the same change.
 
 ## Common Ingredients and Allergies
 
 Below are some common conventions for the transformations:
 - **minimum WAM** requirements, such as `you need to have a WAM over 85 (rip)`, become `85WAM`.
 - **minimum course grade** requirements similarly become `XXGRADE`.
-- **general references to a faculty's majors/minors**, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations.
+- **general references to a faculty's majors/minors**, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations. In some cases, `majors` may also include honours so you would need to do `COMP?H || COMP?1`.
 - **general references to a faculty's programs**, like `you gotta be in one of da Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5). 
+- **general references to a faculty's courses**, like `do 102UOC in compsci courses`, become `102UOC in COMP`. Here, we just use the first four letters of the faculty.
 - any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside.
 
 ### Allergy 1: Exclusions
