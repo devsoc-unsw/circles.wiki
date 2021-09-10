@@ -2,7 +2,7 @@
 
 Status:
 - COMP: done
-- Next priority (ENGG + COMP minors): ENGG, ACCT, FINS, INFSA, MARK, MATH, PSYC
+- Next priority (Computer Science minors): ENGG, ACCT, FINS, INFSA, MARK, MATH, PSYC
 - Then (Commerce majors): COMM, ECON, IBUS, MGMT, TABL
 
 ## Ew hardcoding ... why?
@@ -72,7 +72,7 @@ Below are some common conventions for the transformations:
 
 ### Allergy 1: Exclusions
 
-'Exclusions' are a little spicy. If you see what looks like an exclusion, we need to put it in a different file called _coursesProcessed.json_. For our purposes, in the skeleton file we have pulled all course data into the global variable `COURSES`. All you need to do is add the excluded course / program / major to the **exclusions** key in the `COURSES` dictionary. For example: `COURSES[courseCode]["exclusions"]["MATH1241"] = Higher Level Mathematics 1B`. The exclusion does not need to go into the **processed** value (see also Example 4 below).
+'Exclusions' are a little spicy. If you see what looks like an exclusion, we need to put it in a different file called _coursesProcessed.json_. For our purposes, in the skeleton file we have pulled all course data into the global variable `COURSES`. All you need to do is add the excluded course / program / major to the **exclusions** key in the `COURSES` dictionary. For example: `COURSES[courseCode]["exclusions"]["MATH1241"] = "Higher Level Mathematics 1B"`. The exclusion does not need to go into the **processed** value (see also Example 4 below).
 
 ### Allergy 2: Complex text
 
