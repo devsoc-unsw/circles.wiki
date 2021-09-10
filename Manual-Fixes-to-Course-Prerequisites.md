@@ -121,7 +121,7 @@ This example shows how we can reduce complex requirements to simple operations:
 
 ### Example 4: COMP6721
 
-This example has an exclusion `SENGAH` that has been put into the COURSES dictionary. It does not need to go into the processed pre-requisite:
+This example has an exclusion `SENGAH` that has been put into the `COURSES` dictionary. It does not need to go into the processed pre-requisite:
 
 ```
 "original": "Pre-requisite: MATH1081 AND COMP2521 AND (not enrolled in SENGAH)<br/><br/>"
