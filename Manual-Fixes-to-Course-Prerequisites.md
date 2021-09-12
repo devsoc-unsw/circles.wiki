@@ -73,6 +73,8 @@ Below are some common conventions for the transformations:
 - **general references to a faculty's programs**, like `you gotta be in one of da Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5). 
 - **general references to a faculty's courses**, like `do 102UOC in compsci courses`, become `102UOC in COMP`. Here, we just use the first four letters of the faculty.
 - any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside.
+- **general references to a faculty** should change to, for example, `F Engineering`
+- **general references to a school** should change to, for example, `S Computer Science and Engineering`
 
 ### Allergy 1: Exclusions
 
