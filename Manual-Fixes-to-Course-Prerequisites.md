@@ -5,6 +5,10 @@ Status:
 - Next priority (Computer Science minors): ENGG, ACCT, FINS, INFSA, MARK, MATH, PSYC
 - Then (Commerce majors): COMM, ECON, IBUS, MGMT, TABL
 
+To begin hardcoding, go to the `manual-fixes` branch and then create a branch off that titled, for example, `COMP-manual-fixes`.
+
+When you have finished hardcoding for a faculty, submit a PR to merge into `manual-fixes`.
+
 ## Ew hardcoding ... why?
 Many of the prerequisites in the UNSW Handbook are hand-written by the relevant departments. We need to put them into a format that can be processed by our algorithm. The algorithm checks whether a student satisfies pre-requisites in order to enrol in a course. 
 
