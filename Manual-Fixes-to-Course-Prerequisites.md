@@ -1,9 +1,21 @@
 # Hardcoding Manual Fixes for Course Prerequisites
 
-Status:
-- COMP: done
-- Next priority (Computer Science minors): ENGG (Gabriella), ACCT (Adam), FINS (James), INFS (Jenn), MARK (Kevin), MATH (Sally), PSYC (Sano)
-- Then (Commerce majors): COMM (Vincent rip), ECON (Gabriella), IBUS (Kevin), MGMT, TABL
+Status (top priority listed below):
+- COMP: merged
+- ENGG (Gabriella), 
+- ACCT (Adam), 
+- FINS (James), 
+- INFS (Jenn), 
+- MARK (Kevin), 
+- MATH (Sally), 
+- PSYC (Sano)
+- COMM (Vincent rip)
+- ECON (Gabriella)
+- IBUS (Kevin)
+- MGMT
+- TABL
+
+Completion status: 1 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
 
 To begin hardcoding, go to the `manual-fixes` branch and then create a branch off that titled, for example, `COMP-manual-fixes`.
 
