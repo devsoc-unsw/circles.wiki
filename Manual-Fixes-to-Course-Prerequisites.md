@@ -2,8 +2,8 @@
 
 Status:
 - COMP: done
-- Next priority (Computer Science minors): ENGG, ACCT, FINS, INFSA, MARK, MATH, PSYC
-- Then (Commerce majors): COMM, ECON, IBUS, MGMT, TABL
+- Next priority (Computer Science minors): ENGG (Gabriella), ACCT (Adam), FINS (James), INFS (Jenn), MARK (Kevin), MATH (Sally), PSYC (Sano)
+- Then (Commerce majors): COMM (Vincent rip), ECON, IBUS, MGMT, TABL
 
 To begin hardcoding, go to the `manual-fixes` branch and then create a branch off that titled, for example, `COMP-manual-fixes`.
 
