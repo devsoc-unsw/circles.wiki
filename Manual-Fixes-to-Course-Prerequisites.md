@@ -12,7 +12,7 @@ Status (top priority listed below):
 - COMM (Vincent rip)
 - ECON (Gabriella)
 - IBUS (Kevin)
-- MGMT
+- MGMT (Isaac)
 - TABL
 
 Completion status: 1 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
