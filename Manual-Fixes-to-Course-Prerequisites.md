@@ -5,7 +5,7 @@ Status (top priority listed below):
 - COMP: (Adam)
 - ENGG (Gabriella), 
 - ACCT (Adam), 
-- FINS (James), 
+- FINS (James) PR 
 - INFS (Jenn), 
 - MARK (Kevin), 
 - MATH (Sally), 
@@ -14,7 +14,7 @@ Status (top priority listed below):
 - ECON (Gabriella)
 - IBUS (Kevin)
 - MGMT (Isaac)
-- TABL
+- TABL (James)
 
 Completion status: 0 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
 
