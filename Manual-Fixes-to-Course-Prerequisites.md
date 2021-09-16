@@ -1,7 +1,8 @@
 # Hardcoding Manual Fixes for Course Prerequisites
 
 Status (top priority listed below):
-- COMP: merged
+- (CODE): (PERSON) (STATUS)
+- COMP: (Adam)
 - ENGG (Gabriella), 
 - ACCT (Adam), 
 - FINS (James), 
