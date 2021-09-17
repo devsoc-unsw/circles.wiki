@@ -2,9 +2,9 @@
 
 Status (top priority listed below):
 - (CODE): (PERSON) (STATUS)
-- COMP: (Adam)
+- COMP: (Adam) MERGED
 - ENGG (Gabriella), 
-- ACCT (Adam), 
+- ACCT (Adam), MERGED
 - FINS (James) PR 
 - INFS (Jenn), 
 - MARK (Kevin), 
