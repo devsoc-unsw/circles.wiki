@@ -1,8 +1,8 @@
 # Stories
-• [TABL3755 - UNSW IMPOSSIBLE DIFFICULTY SPEED RUN ANY %](#TABL3755) - James Ji 16/9/2021  
+• [TABL3755 - UNSW's stance on taxation?](#TABL3755) - James Ji 16/9/2021  
 • [Courses with multiple (separate) enrolment rules?](#multiple-course-enrolment-rules) - James Ji 22/9/2021
 
-## TABL3755 - UNSW IMPOSSIBLE DIFFICULTY SPEED RUN ANY % <a name="TABL3755"></a>
+## TABL3755 - UNSW' stance on taxation? % <a name="TABL3755"></a>
 In [2019](https://www.handbook.unsw.edu.au/undergraduate/courses/2019/TABL3755/), [2020](https://www.handbook.unsw.edu.au/undergraduate/courses/2020/TABL3755/) and [2021](https://www.handbook.unsw.edu.au/undergraduate/courses/2021/TABL3755/), TABL3755's conditions for enrolment was stated as:
 
 `Prerequisite: LEGT2751 or TABL2751 or LAWS3147`
