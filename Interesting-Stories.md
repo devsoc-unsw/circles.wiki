@@ -2,6 +2,19 @@
 • [TABL3755 - UNSW IMPOSSIBLE DIFFICULTY SPEED RUN ANY %](#TABL3755) - James Ji 16/9/2021  
 • [Courses with multiple (separate) enrolment rules?](#multiple-course-enrolment-rules) - James Ji 22/9/2021
 
+## TABL3755 - UNSW IMPOSSIBLE DIFFICULTY SPEED RUN ANY % <a name="TABL3755"></a>
+In [2019](https://www.handbook.unsw.edu.au/undergraduate/courses/2019/TABL3755/), [2020](https://www.handbook.unsw.edu.au/undergraduate/courses/2020/TABL3755/) and [2021](https://www.handbook.unsw.edu.au/undergraduate/courses/2021/TABL3755/), TABL3755's conditions for enrolment was stated as:
+
+`Prerequisite: LEGT2751 or TABL2751 or LAWS3147`
+
+Here is the [2022](https://www.handbook.unsw.edu.au/undergraduate/courses/2022/TABL3755/) version. The condition is now:
+
+`Prerequisite: LEGT2751 or TABL2751 and LAWS3147`
+
+But this is physically impossible because [searching LAWS3147 in the handbook](https://www.handbook.unsw.edu.au/search?q=LAWS3147) shows that it no longer exists as a course.
+
+Maybe this is UNSW's way of telling us that TABL3755, "Taxation of Business Entities", is actually useless in the real world since businesses would NEVER abuse tax loopholes anyways 😆 
+
 ## Courses with multiple (separate) enrolment rules? <a name="multiple-course-enrolment-rules"></a>
 One day I was looking through the conditions to try and see which pattern to incorporate into the algorithm next when I saw that SENG4920 had the following information:
 
