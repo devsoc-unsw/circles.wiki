@@ -87,7 +87,7 @@ Below are some common conventions for the transformations:
 - **general references to a faculty's majors/minors**, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations. In some cases, `majors` may also include honours so you would need to do `COMP?H || COMP?1`.
 - **general references to a faculty's programs**, like `you gotta be in one of da Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5). 
 - **general references to a faculty's courses**, like `do 102UOC in compsci courses`, become `102UOC in COMP`. Here, we just use the first four letters of the faculty.
-- any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside.
+- any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside. For example, "Co-requisite: COMP1511 and COMP1521" becomes `[COMP1511 && COMP1521]
 - **general references to a faculty** should change to, for example, `F Engineering`
 - **general references to a school** should change to, for example, `S Computer Science and Engineering`
 
