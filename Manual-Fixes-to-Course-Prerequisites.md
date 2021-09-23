@@ -15,7 +15,7 @@ Status (top priority listed below):
 - IBUS (Kevin)
 - MGMT (Isaac)
 - TABL (James) PR
-- ACTL (Adam) PR
+- ACTL (Adam) **MERGED**
 
 Completion status: 2 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
 
