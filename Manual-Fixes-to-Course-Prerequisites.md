@@ -6,14 +6,14 @@ Status (top priority listed below):
 - ENGG (Gabriella), 
 - ACCT (Adam), **MERGED**
 - FINS (James) PR 
-- INFS (Jenn), 
+- INFS (Jenn), **MERGED**
 - MARK (Kevin), 
 - MATH (Sally), 
 - PSYC (Sano)
 - COMM (Vincent rip)
 - ECON (Gabriella)
 - IBUS (Kevin)
-- MGMT (Isaac)
+- MGMT (Isaac) **MERGED**
 - TABL (James) PR
 - ACTL (Adam) **MERGED**
 - SENG (James)
