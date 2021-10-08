@@ -5,20 +5,20 @@ Status (top priority listed below):
 - COMP: (Adam) **MERGED**
 - ENGG (Gabriella), 
 - ACCT (Adam), **MERGED**
-- FINS (James) PR 
+- FINS (James) **MERGED** 
 - INFS (Jenn), **MERGED**
-- MARK (Kevin), 
+- MARK (Kevin),**MERGED**
 - MATH (Sally), 
 - PSYC (Sano)
 - COMM (Vincent rip)
 - ECON (Gabriella)
 - IBUS (Kevin)
 - MGMT (Isaac) **MERGED**
-- TABL (James) PR
+- TABL (James) **MERGED**
 - ACTL (Adam) **MERGED**
 - SENG (James)
 
-Completion status: 3 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
+Completion status: 8 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
 
 To begin hardcoding, go to the `manual-fixes` branch and then create a branch off that titled, for example, `COMP-manual-fixes`.
 
