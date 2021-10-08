@@ -86,10 +86,14 @@ Below are some common conventions for the transformations:
 - **minimum course grade** requirements similarly become `XXGRADE`.
 - **general references to a faculty's majors/minors**, like `102UOC in Computer Science majors`, become `102UOC in COMP?1`. For minors we would say `COMP?2` and for honours `COMP?H`. The `?` tells us that this needs to be mapped to some group of majors/minors/honours specialisations. In some cases, `majors` may also include honours so you would need to do `COMP?H || COMP?1`.
 - **general references to a faculty's programs**, like `you gotta be in one of da Actuarial Studies programs`, become `ACTL#`. We use the four letters associated with that faculty followed by a `#` (see Example 5). 
-- **general references to a faculty's courses**, like `do 102UOC in compsci courses`, become `102UOC in COMP`. Here, we just use the first four letters of the faculty.
+- **general references to a specific subject area**, like `do 102UOC in compsci courses`, become `102UOC in COMP`. Here, we just use the first four letters. 
+
+**Note**: This can be a bit ambiguous with things. E.g. 12UOC in Business courses. Does this refer to ZBUS or F Business? As a last resort, can contact faculties via the official circles email to clarify
 - any requirements described as a **co-requisite** should go inside square brackets, with the usual transformations inside. For example, "Co-requisite: COMP1511 and COMP1521" becomes `[COMP1511 && COMP1521]`
+
+For the below, refer to the faculty and school mappings for the exact code
 - **general references to a faculty** should change to, for example, `F Engineering`
-- **general references to a school** should change to, for example, `S Computer Science and Engineering`
+- **general references to a school** should change to, for example, `S Chemistry`
 
 ### Allergy 1: Exclusions
 
