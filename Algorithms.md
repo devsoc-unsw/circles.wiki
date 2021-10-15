@@ -36,5 +36,14 @@ Many courses have requirements with the "in" keyword. E.g. "12UOC in L2 MATH". F
 3. The Category Class has methods to get the UOC the user has taken belonging to that category (in this case, the UOC of courses beginning with MATH2
 4. If >= 12UOC in this category, the UOCCondition validates as true
 
+There is also a User class inside conditions.py. This contains all the relevant data and methods that might be useful for a user. The frontend passes some data to our API which then creates a User from that data. We then use the User to check if a course can be taken or not.
+
+### unselect_course() and problems loading condition objects
+This is the one tricky method in User. The idea is, when someone unselects a course on the frontend, we need to return a list of courses that could potentially be affected. E.g. unselecting COMP1511 would "affect" COMP2521 since COMP1511 is a prerequisite of COMP2521.
+
+You might already realise that any implementation would involve having access to the Condition objects for the courses. But where do we get these Condition objects? There is a conditions.pkl file which stores all the Conditions but due to the problems with pickle and importing*. A workaround I've done is to load the condition tokens, then when the unselect_course() method is called, use create_condition() to create the necessary condition objects. Please have a read of the code.
+
+*Read up on this if you're interested, I think the solution requires separating the User from conditions.py or with absolute path imports or something but then you'd have to make sure this works with docker and etc my brain is too small and there is no time someone in the future pls fix this.
+
 # Creating a Condition from Tokens <a name="Creating-Condition-From-Token"></a>
-Have a read through the ```create_condition``` function. Tokens are read from left to right and then Conditions and Categories are created recursively. We can attach an optional parameter that is the course this condition belongs to. This is needed to check for exclusions.
+Have a read through the ```create_condition``` function. Tokens are read from left to right and then Conditions and Categories are created recursively. We can attach an optional parameter that is the course this condition belongs to. This is needed to check for exclusions since we must know the course in order to know what it excludes.
