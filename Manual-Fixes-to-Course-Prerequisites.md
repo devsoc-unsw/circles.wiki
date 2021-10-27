@@ -3,16 +3,16 @@
 Status (top priority listed below):
 - (CODE): (PERSON) (STATUS)
 - COMP: (Adam) **MERGED**
-- ENGG (Gabriella), 
+- ENGG (Gabriella), PR 
 - ACCT (Adam), **MERGED**
 - FINS (James) **MERGED** 
 - INFS (Jenn), **MERGED**
 - MARK (Kevin),**MERGED**
-- MATH (Sally), 
-- PSYC (Sano)
-- COMM (Vincent rip)
-- ECON (Gabriella)
-- IBUS (Kevin)
+- MATH (Sally), PR
+- PSYC (Sano) PR 
+- COMM (Vincent rip) PR
+- ECON (Gabriella) PR
+- IBUS (Kevin) EMPTY
 - MGMT (Isaac) **MERGED**
 - TABL (James) **MERGED**
 - ACTL (Adam) **MERGED**
