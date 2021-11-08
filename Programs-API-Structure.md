@@ -29,6 +29,18 @@ All specialisations can be identified as **5 letters + 1 number (&&&&&#)**.
 * UOC
 * **Structure** (Core courses for the specialisation, electives etc.)
 
+## Course
+Finally there are courses, pretty self-explanatory. Each course has its own requirements before a student can be enrolled in it. This can include:
+* Pre-requisites 
+* Co-requisite/Exclusion 
+* Minimum UOC (required)
+* Minimum WAM (required) 
+* Be enrolled in a specific Faculty/Specialisation/Program
+
+These conditions can vary from very simple Overall, these conditions can be very difficult to process and due to the sheer amount of courses within UNSW can even be wrong as the handbooks can also have mistakes in them. 
+
+Courses can be identified as **4 letters + 4 number (&&&&####)**. For example [COMP1511](https://www.handbook.unsw.edu.au/undergraduate/courses/2022/COMP1511?year=2022).
+
 ========================
 Then explain the API + comment
 ========================
