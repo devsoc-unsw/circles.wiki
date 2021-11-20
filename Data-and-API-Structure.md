@@ -13,7 +13,7 @@ In general, this is the highest level structure for any university degree.
 * Code (4 digit number)
 * Duration (Expected years till completion of degree)
 * Faculty
-* Components -
+* **Components** -------
 * **Specialisation Structure** (Major + Minors) 
 * **Non-Specialisation Structure** (Courses/Program structure that all students in the program must complete that cannot be found in a specialisation)
 To determine whether a 
