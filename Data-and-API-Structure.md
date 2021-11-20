@@ -16,7 +16,15 @@ In general, this is the highest level structure for any university degree.
 * **Components** -------
 * **Specialisation Structure** (Major + Minors) 
 * **Non-Specialisation Structure** (Courses/Program structure that all students in the program must complete that cannot be found in a specialisation)
-To determine whether a 
+* **FE (Free electives)**
+* **GE (General Education)**
+If applicable, each rule underneath the above headings will include number of credit points required to complete it as well as the type (i.e core/elective)
+
+If we think about 2 common programs, Computer Science and Commerce. In computer science, you must choose a major (COMPA1, COMPN1, COMPJ1 etc). We will put majors under specialisation data because the specific courses one must take are found deeper within each specialisation. Comp-sci also has free electives and general education which we will include. Pretty Simple
+
+If we have a look at commerce, the integrated first year courses state that we must take 48UOC of the following courses. These courses are already specified and we cannot find integrated first year courses anywhere in a specialisation. Therefore this will go under non-specialisation. This also applied for myBcom and Final year sythesis. Within majors though, we are given a list of major codes that we must then go further into to find specific courses. Majors will go under specialisation data.
+
+P.s Ignore science because I think it's not working as intended
 
 ## Specialisation
 Specialisation is the next level down and can be either a major or minor. A student can take none/multiple specialisations depending on their program. For example, assuming a student is enrolled in **3778**, they have a **compulsory major** and have an **optional minor**. This means that they could be completing a **major** [COMPY1](https://www.handbook.unsw.edu.au/undergraduate/specialisations/2022/COMPY1) and a **minor** [ACCTA2](https://www.handbook.unsw.edu.au/undergraduate/specialisations/2022/ACCTA2). 
