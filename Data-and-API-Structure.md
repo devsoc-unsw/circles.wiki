@@ -13,8 +13,10 @@ In general, this is the highest level structure for any university degree.
 * Code (4 digit number)
 * Duration (Expected years till completion of degree)
 * Faculty
-* **Specialsation Structure** (Major + Minors) 
-* **General Structure** (Courses/Program structure that all students in the program must complete regardless of major/minor ie. core courses or general education)
+* **Components -->
+* **Specialisation Structure** (Major + Minors) 
+* **Non-Specialisation Structure** (Courses/Program structure that all students in the program must complete that cannot be found in a specialisation)
+To determine whether a 
 
 ## Specialisation
 Specialisation is the next level down and can be either a major or minor. A student can take none/multiple specialisations depending on their program. For example, assuming a student is enrolled in **3778**, they have a **compulsory major** and have an **optional minor**. This means that they could be completing a **major** [COMPY1](https://www.handbook.unsw.edu.au/undergraduate/specialisations/2022/COMPY1) and a **minor** [ACCTA2](https://www.handbook.unsw.edu.au/undergraduate/specialisations/2022/ACCTA2). 
