@@ -3,20 +3,20 @@
 Status (top priority listed below):
 - (CODE): (PERSON) (STATUS)
 - COMP: (Adam) **MERGED**
-- ENGG (Gabriella), PR 
+- ENGG (Gabriella), **MERGED**
 - ACCT (Adam), **MERGED**
 - FINS (James) **MERGED** 
 - INFS (Jenn), **MERGED**
 - MARK (Kevin),**MERGED**
 - MATH (Sally), PR
-- PSYC (Sano) PR 
+- PSYC (Sano) **MERGED** 
 - COMM (Vincent rip) PR
 - ECON (Gabriella) PR
 - IBUS (Kevin) EMPTY
 - MGMT (Isaac) **MERGED**
 - TABL (James) **MERGED**
 - ACTL (Adam) **MERGED**
-- SENG (James)
+- SENG (James) **MERGED**
 
 Completion status: 8 / 122. To see all study areas, run `cat conditionsProcessed.json | grep -Eo '"[A-Z]{4}' | sort | uniq | wc -l`
 
