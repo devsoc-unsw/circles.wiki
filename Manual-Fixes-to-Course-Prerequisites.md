@@ -11,7 +11,7 @@ Status (top priority listed below):
 - MATH (Sally), PR
 - PSYC (Sano) **MERGED** 
 - COMM (Vincent rip) PR
-- ECON (Gabriella) PR
+- ECON (Gabriella) **MERGED**
 - IBUS (Kevin) EMPTY
 - MGMT (Isaac) **MERGED**
 - TABL (James) **MERGED**
