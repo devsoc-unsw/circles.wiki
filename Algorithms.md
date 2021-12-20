@@ -47,7 +47,7 @@ Many courses have requirements with the "in" keyword. E.g. "12UOC in L2 MATH". F
 4. The UOCCondition will use this Category to check the applicable UOC of the user when in order to validate() itself.
 
 ### User
-There is a User class inside conditions.py. The frontend will pass some user data to our API which then creates a User from that data. This User will be passed to our Condition object's `is_unlocked()` method to determine if the User can take this course or not.
+There is a User class. The frontend will pass some user data to our API which then creates a User from that data. This User will be passed to our Condition object's `is_unlocked()` method to determine if the User can take this course or not.
 
 #### unselect_course() and problems loading condition objects
 This is a tricky method in User which I thought I would elaborate on. When someone unselects a course on the frontend, we need to return a list of courses that could potentially be affected. E.g. unselecting COMP1511 would "affect" COMP2521 since COMP1511 is a prerequisite of COMP2521. It makes sense that the user should know that unselecting COMP1511 should unselect COMP2521.
