@@ -10,7 +10,7 @@ Status (top priority listed below):
 - MARK (Kevin),**MERGED**
 - MATH (Sally), PR
 - PSYC (Sano) **MERGED** 
-- COMM (Vincent rip) PR
+- COMM (Vincent rip) **MERGED**
 - ECON (Gabriella) **MERGED**
 - IBUS (Kevin) EMPTY
 - MGMT (Isaac) **MERGED**
